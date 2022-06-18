@@ -19,3 +19,5 @@
 3.	On the verification mail select “Click Here” link to verify the account
 4.	To generate new verification link user should enter email ID and Password in Sign in page
 5.	If client try to signup with existing user email ID then an error message as “” should get displayed
+
+![1. Sign Up](https://github.com/Rajeshkumar-Murugan/guvi-hackathon2-frontend/blob/main/Documentation/Sign%20Up.png)
